@@ -11,8 +11,8 @@ CREATE TABLE Groups (
         CONSTRAINT CK_Groups_Name CHECK (LEN([Name]) > 0),
     Rating INT NOT NULL
         CONSTRAINT CK_Groups_Rating CHECK (Rating BETWEEN 0 AND 5),
-    Year INT NOT NULL
-        CONSTRAINT CK_Groups_Year CHECK (Year BETWEEN 1 AND 5)
+    [Year] INT NOT NULL
+        CONSTRAINT CK_Groups_Year CHECK  ([Year] BETWEEN 1 AND 5)
     );
 
 CREATE TABLE Faculties (

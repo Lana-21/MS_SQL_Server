@@ -20,16 +20,16 @@ WHERE Financing < 11000 OR Financing > 25000;
 SELECT [Name] 
 FROM dbo.Faculties 
 WHERE [Name] <> N'Computer Science';
-SELECT Surname, [Position] 
+SELECT Surname, Position 
 FROM dbo.Teachers 
 WHERE IsProfessor = 0;
-SELECT Surname, [Position], Salary, Premium 
+SELECT Surname, Position, Salary, Premium 
 FROM dbo.Teachers 
 WHERE IsAssistant = 1 AND Premium BETWEEN 160 AND 550;
 SELECT Surname, Salary 
 FROM dbo.Teachers 
 WHERE IsAssistant = 1;
-SELECT Surname, [Position] 
+SELECT Surname, Position 
 FROM dbo.Teachers 
 WHERE EmploymentDate < '2000-01-01';
 SELECT [Name] AS [Name of Department] 

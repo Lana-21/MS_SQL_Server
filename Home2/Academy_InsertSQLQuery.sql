@@ -17,7 +17,7 @@ INSERT INTO dbo.Departments ([Name], Financing) VALUES
 (N'Cybersecurity', 18000),
 (N'Applied Mathematics', 8000),
 (N'Database Systems', 27000);
-INSERT INTO dbo.Teachers (EmploymentDate, IsAssistant, IsProfessor, [Name], [Position], Premium, Salary, Surname) VALUES
+INSERT INTO dbo.Teachers (EmploymentDate, IsAssistant, IsProfessor, [Name], Position, Premium, Salary, Surname) VALUES
 ('1995-03-15', 0, 1, N'Олександр', N'Professor', 300, 1500, N'Бондар'),
 ('1998-09-01', 0, 1, N'Анна', N'Professor', 200, 950, N'Мороз'),
 ('2005-02-10', 1, 0, N'Дмитро', N'Assistant', 250, 800, N'Лисенко'),

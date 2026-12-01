@@ -95,4 +95,3 @@ CREATE TABLE dbo.GroupsLectures (
         CONSTRAINT FK_GroupsLectures_Lectures FOREIGN KEY (LectureId)
         REFERENCES dbo.Lectures (Id)
 );
-GO

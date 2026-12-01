@@ -44,4 +44,3 @@ INSERT INTO dbo.GroupsLectures (GroupId, LectureId) VALUES
     (2, 2),
     (3, 3),
     (4, 4);
-GO

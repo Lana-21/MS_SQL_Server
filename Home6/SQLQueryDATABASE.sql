@@ -105,7 +105,6 @@ CREATE TABLE HR.ArchivedEmployees
     Salary MONEY NOT NULL,
     DismissedDate DATETIME NOT NULL DEFAULT GETDATE()
 );
-GO
 CREATE TABLE CRM.Clients
 (
     Id INT IDENTITY(1, 1) NOT NULL

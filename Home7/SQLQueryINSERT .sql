@@ -28,7 +28,7 @@ INSERT INTO Customers (FullName, Phone, Email, RegisteredAt) VALUES
 (N'Sofiia Kravchenko', N'+380666667788', N'sofiia.kravchenko@example.com', '2026-06-01'),
 (N'Pavlo Savchenko', N'+380977778899', N'pavlo.savchenko@example.com', '2026-07-18'),
 (N'Iryna Zaitseva', N'+380508889900', N'iryna.zaitseva@example.com', '2026-08-25');
-INSERT INTO CustomerProfiles (CustomerId, BirthDate, Address, BonusBalance) VALUES
+INSERT INTO CustomerProfiles (CustomerId, BirthDate, [Address], BonusBalance) VALUES
 (1, '1994-03-12', N'Lviv, Horodotska St, 45', 250.00),
 (2, '1998-07-24', N'Kyiv, Sichovykh Striltsiv, 12', 500.00),
 (3, '1990-11-02', N'Lviv, Shevchenka St, 88', 120.00),

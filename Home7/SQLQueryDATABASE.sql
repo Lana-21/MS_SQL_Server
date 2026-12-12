@@ -29,7 +29,7 @@ CREATE TABLE CustomerProfiles (
     Id INT IDENTITY(1,1) PRIMARY KEY,
     CustomerId INT NOT NULL UNIQUE,
     BirthDate DATE NULL,
-    Address NVARCHAR(250) NULL,
+    [Address] NVARCHAR(250) NULL,
     BonusBalance DECIMAL(10,2) NOT NULL DEFAULT 0 CHECK (BonusBalance >= 0),
     CONSTRAINT FK_CustomerProfiles_Customers FOREIGN KEY (CustomerId)
         REFERENCES Customers(Id)
